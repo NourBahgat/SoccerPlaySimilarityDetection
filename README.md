@@ -27,11 +27,11 @@ Open `http://localhost:3000` and switch between modes!
 
 ## Features
 
-- ⚽ **Cross-Match Analysis**: Compare tactical moments between different matches
-- 🎬 **Sequence Detection**: Find similar 3-5 second tactical patterns
-- 📊 **Single Frame Mode**: Compare individual moments (1 second each)
-- 🎮 **Interactive UI**: Side-by-side visualization with auto-play
-- 🔄 **Translation-Invariant**: Formations compared regardless of field position
+-  **Cross-Match Analysis**: Compare tactical moments between different matches
+-  **Sequence Detection**: Find similar 3-5 second tactical patterns
+-  **Single Frame Mode**: Compare individual moments (1 second each)
+-  **Interactive UI**: Side-by-side visualization with auto-play
+-  **Translation-Invariant**: Formations compared regardless of field position
 
 ## Two Modes
 
