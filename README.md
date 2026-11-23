@@ -47,12 +47,21 @@ Compares n-consecutive frames (3-5+ seconds). Good for:
 - Counter-attacks
 - Tactical transitions
 
-## Documentation
+## Data
 
-- **`SETUP.md`** - Complete setup guide
-- **`CROSS_MATCH_SETUP.md`** - Cross-match pipeline details
-- **`SEQUENCE_SIMILARITY.md`** - Sequence detection guide
-- **`SEQUENCE_QUICKSTART.md`** - Quick reference
+Put the per-match tracking files (JSONL, one frame per line) in a `data/` folder, named by match ID:
+
+```
+data/
+├── match_3812.jsonl
+└── match_3815.jsonl
+```
+
+Data files and generated `outputs/` are not tracked in this repository.
+
+**Troubleshooting**
+- *"No data files found"*: check that the files are in `data/` and follow the `match_<id>.jsonl` naming.
+- *The UI shows no results*: run the pipeline(s) first, then restart `api/server.py` so it reloads the outputs.
 
 ## Configuration
 
